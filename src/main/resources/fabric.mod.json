@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "stickseller",
+  "version": "${version}",
+  "name": "Stick Seller",
+  "description": "Shift+K in a villager trade window sells all sticks at once.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.stickseller.StickSellerClient"] },
+  "depends": {
+    "fabricloader": ">=0.19.2",
+    "minecraft": "~26.1",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
